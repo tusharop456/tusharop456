@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" width="1400" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Tushar Prasad</title>
+  <desc id="desc">Cybersecurity, Artificial Intelligence and Software Engineering. Three connected layers of a circuit.</desc>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#8B949E" opacity=".37"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1400" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1400" height="360" fill="#0D1117"/>
+    <rect x="700" width="700" height="360" fill="url(#dots)"/>
+    <rect x="700" width="392" height="360" fill="url(#fade)"/>
+    <g transform="translate(1174 178) scale(1)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#36414B" stroke-width="1.5">
+        <path d="M-290 -208 337 154 M-337 -154 290 208 M-290 208 337 -154 M-337 154 290 -208"/>
+        <path d="M0 -258V245 M-185 -182V197 M185 -182V197" stroke-dasharray="4 9"/>
+        <path d="M-258 -16H-173L-100 -58 M102 57 179 13H314 M-86 90 -179 144H-257 M93 -97 178 -146H266"/>
+      </g>
+      <path d="M-151 -72 -209 -105H-265 M98 86 169 127H320 M-91 13 -173 60H-210 M91 -13 173 -60H310" stroke="#F5B942" stroke-width="2.5"/>
+      <g stroke="#F5B942" stroke-width="2.5" fill="#0D1117">
+        <circle cx="-151" cy="-72" r="6"/><circle cx="169" cy="127" r="6"/>
+        <circle cx="-210" cy="60" r="6"/><circle cx="173" cy="-60" r="6"/>
+      </g>
+      <g fill="#161B22" stroke="#8794A2" stroke-width="2">
+        <path d="M-137 59 0 -20 137 59 0 138Z"/>
+        <path d="M-137 0 0 -79 137 0 0 79Z"/>
+      </g>
+      <path d="M-137 59V-59 M137 59V-59 M0 138V20" stroke="#8794A2" stroke-width="2" stroke-dasharray="4 6"/>
+      <path d="M-137 -59 0 -138 137 -59 0 20Z" fill="#372B18" stroke="#F5B942" stroke-width="3"/>
+      <path d="M-98 -59 0 -115 98 -59 0 -3Z" stroke="#F5B942" stroke-width="1.5" opacity=".65"/>
+      <path d="M-56 -59 0 -91 56 -59 0 -27Z" fill="#D99A27"/>
+      <path d="M-56 -59 0 -91 56 -59 0 -51Z" fill="#F5B942"/>
+      <path d="M-96 -59H-56 M56 -59H96" stroke="#F5B942" stroke-width="2"/>
+      <g fill="#0D1117" stroke="#F5B942" stroke-width="3">
+        <circle cx="-137" cy="-59" r="6"/><circle cx="137" cy="-59" r="6"/>
+        <circle cy="20" r="6"/><circle cy="79" r="6"/><circle cy="138" r="6"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1398" height="358" rx="19" stroke="#36414B" stroke-width="2" fill="none"/>
+  <g transform="translate(81 79)" fill="#F5B942">
+    <path d="M0 0H86V7H0Z M95 0H113V7H95Z M122 0H129V7H122Z"/>
+  </g>
+  <g fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif">
+    <text x="75" y="190" textLength="815" lengthAdjust="spacingAndGlyphs" font-size="88" font-weight="700" letter-spacing="4">TUSHAR PRASAD</text>
+    <text x="80" y="255" textLength="815" lengthAdjust="spacingAndGlyphs" font-size="31" fill="#C3CCD5">Cybersecurity<tspan fill="#F5B942">  •  </tspan>Artificial Intelligence<tspan fill="#F5B942">  •  </tspan>Software Engineering</text>
+  </g>
+</svg>
