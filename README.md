@@ -5,47 +5,71 @@
   <img src="./assets/banner-light.svg" width="100%" alt="Tushar Prasad — Cybersecurity, Artificial Intelligence and Software Engineering">
 </picture>
 
-I'm Tushar, a **cybersecurity student and developer**. I build defensive security tools, AI assistants and software that automates repetitive work.
-
-I'm learning how to evaluate retrieval-augmented generation (RAG) and design backend services that keep sensitive data out of model prompts.
+I'm **Tushar Prasad**, a cybersecurity student and developer. I build defensive tools, AI assistants and browser applications that automate everyday tasks.
 
 ## Featured projects
 
-### [VoiceOps](https://github.com/tusharop456/VoiceOps) · Voice support assistant
+### [VoiceOps](https://github.com/tusharop456/VoiceOps) · Voice support with retrieval-augmented generation
 
-A Python assistant that answers customer questions using Gemini and policy documents. It checks order details against a synthetic dataset and removes personal fields before the model sees the results.
+**Python · Gemini · Sentence Transformers · Gnani**
 
-On [52 support questions](https://github.com/tusharop456/VoiceOps/blob/9958bff18627af2e298ab7e271437f718d877290/docs/FINAL_RESULTS_REVIEW.md), the RAG system matched the expected decision **48 times (92.31%)** versus **14 (26.92%)** for the baseline. This measures decision labels only. Answer quality and speech recognition need separate evaluation.
+I built a voice assistant that retrieves support policies and verifies fictional orders. The order tool removes names, contact details and delivery PINs before sending results to the model.
 
-[Download the 43-second demo (MP4)](https://raw.githubusercontent.com/tusharop456/VoiceOps/9958bff18627af2e298ab7e271437f718d877290/demo.mp4)
+On 52 saved practice questions, the decision matched an accepted label **14/52 (26.92%)** with the baseline and **48/52 (92.31%)** with retrieval. This metric measures neither answer quality nor speech recognition.
+
+<a href="https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/demo.mp4"><img src="./assets/voiceops.png" width="640" alt="Baseline and retrieval decision matches on the same 52 questions"></a>
+
+[43-second demo](https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/demo.mp4) · [Baseline](https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/sample_outputs/benchmarks/revised_final/baseline/summary.json) · [Retrieval](https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/sample_outputs/benchmarks/revised_final/rag/summary.json)
 
 ### [OnionIntel](https://github.com/tusharop456/OnionIntel) · Defensive threat research
 
-A Python tool for tracking changes in threat indicators across sources. It sanitizes HTML before parsing, stores observations locally in SQLite and generates Markdown reports. [Network policy tests](https://github.com/tusharop456/OnionIntel/blob/0260abfe983ade7e2d0dcb3e0f2f9973b304cd1a/tests/test_security.py) check that a failed Tor connection stops the request.
+**Python · SQLite · pytest**
 
-### [GatherWise](https://github.com/tusharop456/GatherWise) · Event planning
+A missing page can look like a removed threat indicator. I built a comparison that keeps the last usable snapshot when extraction fails. It sanitizes HTML before analysis and stores observations locally for structured reporting.
 
-A React and TypeScript planner that turns event details into a budget and task list. The Express backend validates Gemini proposals before users can apply them. [Failure tests](https://github.com/tusharop456/GatherWise/blob/922e66e4c57bd57e0a79f0ab91b8fb1a4bd8e8f4/tests/liveAiFailure.test.ts) cover truncated replies, malformed JSON and timeouts.
+<a href="https://github.com/tusharop456/OnionIntel/blob/e0cb1d74fb3fe0531fd81a75cc804bdd96b4bc02/docs/assets/walkthrough.mp4"><img src="./assets/onionintel.png" width="640" alt="Synthetic snapshot report separating new, removed, unchanged and inconclusive evidence"></a>
 
-### [Chess Analyzer](https://github.com/tusharop456/chess-analyzer) · Local game review
+[Offline demonstration](https://github.com/tusharop456/OnionIntel/blob/e0cb1d74fb3fe0531fd81a75cc804bdd96b4bc02/docs/assets/walkthrough.mp4) · [Snapshot tests](https://github.com/tusharop456/OnionIntel/blob/e0cb1d74fb3fe0531fd81a75cc804bdd96b4bc02/tests/test_snapshots.py)
 
-Players can review games offline with Stockfish running in a browser worker and games saved in IndexedDB. The TypeScript controller [discards late engine results](https://github.com/tusharop456/chess-analyzer/blob/261abac32104144cd9c07c70a2adf1e3424be039/src/core/__tests__/engineController.test.ts) when a player switches positions mid-search.
+### [Chess Analyzer](https://github.com/tusharop456/chess-analyzer) · Offline game review
 
-## Tools I use
+**TypeScript · React · WebAssembly · IndexedDB**
 
-- **Languages** · Python, TypeScript, JavaScript, SQL, Dart
-- **Defensive security** · URL validation, HTML sanitization, indicator extraction
-- **AI and retrieval** · Gemini, Sentence Transformers, NumPy
+Players can import a game, review a blunder and retry the position. Stockfish runs in a browser worker and works offline once the app and engine are cached. I included move history in the evaluation cache so identical boards with different repetition histories stay separate.
+
+<a href="https://github.com/tusharop456/chess-analyzer/blob/584d4ee458512a45682b3a5f06957f48dd22af77/docs/assets/demos/walkthrough.mp4"><img src="./assets/chess-analyzer.webp" width="640" alt="Stockfish highlights the knight capture on f7 and offers a retry drill"></a>
+
+[Game walkthrough](https://github.com/tusharop456/chess-analyzer/blob/584d4ee458512a45682b3a5f06957f48dd22af77/docs/assets/demos/walkthrough.mp4) · [Draw-history tests](https://github.com/tusharop456/chess-analyzer/blob/584d4ee458512a45682b3a5f06957f48dd22af77/src/core/__tests__/searchHistory.test.ts)
+
+### [GatherWise](https://github.com/tusharop456/GatherWise) · Event budgets and timelines
+
+**React · TypeScript · Express · Vitest**
+
+I built a planner that turns event details into a proposed budget and task list. The server validates structured Gemini responses and handles timeouts and malformed replies before a plan can be applied. **The demo uses deterministic sample data.**
+
+<a href="https://github.com/tusharop456/GatherWise/blob/fa7f6592cc809f5161361652427ce605bad918c8/docs/assets/demos/walkthrough.mp4"><img src="./assets/gatherwise.webp" width="640" alt="Sample wedding plan showing planned costs, spending and upcoming tasks"></a>
+
+[Sample walkthrough](https://github.com/tusharop456/GatherWise/blob/fa7f6592cc809f5161361652427ce605bad918c8/docs/assets/demos/walkthrough.mp4) · [Failure tests](https://github.com/tusharop456/GatherWise/blob/fa7f6592cc809f5161361652427ce605bad918c8/tests/liveAiFailure.test.ts)
+
+## Also exploring
+
+- [TechExpo — Child Safety Monitor](https://github.com/tusharop456/techexpo) · A Flutter and FastAPI prototype for reviewing screen time and alerts with synthetic family data.
+- [Stadium Companion](https://github.com/tusharop456/stadium-companion) · A React and Firestore prototype with simulated match events, food orders and delivery estimates.
+
+## Technical skills
+
+- **Languages** · Python, TypeScript, JavaScript, Dart, SQL
+- **Defensive engineering** · HTML sanitization, indicator extraction, access control
+- **AI and retrieval** · Retrieval-augmented generation (RAG), Gemini, Sentence Transformers
 - **Backend** · Node.js, Express, FastAPI
 - **Web and mobile** · React, Flutter
-- **Data storage** · SQLite, IndexedDB, Firestore
-- **Development tools** · Git, Vite, npm
-- **Testing** · unittest, pytest, Vitest, Playwright
+- **Persistence** · SQLite, IndexedDB, Firestore
+- **Testing and tools** · Git, pytest, Vitest, Playwright, Firebase Emulator Suite
 
 ## How I work
 
-I write regression tests for failures such as duplicate support tickets and stale analysis results. I keep evaluation summaries alongside the code so readers can check what each score measures.
+I turn failures into regression tests, from [invalid proposal inputs](https://github.com/tusharop456/GatherWise/blob/fa7f6592cc809f5161361652427ce605bad918c8/tests/aiSchema.test.ts) to [stale order updates](https://github.com/tusharop456/stadium-companion/blob/b13f5af889e35da725db08b2ca80c318ef857894/tests/rules.mjs). I use [offline fixtures](https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/tests/test_demo.py) to check which fields leave an order lookup and keep [evaluation methods and limitations](https://github.com/tusharop456/VoiceOps/blob/dd74c41652834acbbd9e5aa5c0b20f251f18bdf1/docs/FINAL_RESULTS_REVIEW.md) alongside the results.
 
 ## Connect
 
-For questions or a contribution, open an issue on the relevant [GitHub project](https://github.com/tusharop456?tab=repositories).
+For a question or contribution, open an issue on the relevant [project](https://github.com/tusharop456?tab=repositories).
